@@ -1,5 +1,8 @@
 # StickStore
 
+<img src="Gitimage.png" alt="Project Screenshot" width="400">
+
+
 **StickStore** is an ultra-lightweight, zero-dependency web app store and server manager built specifically for **OpenStick** (Qualcomm MSM8916 / Snapdragon 410 4G LTE USB dongles running Debian ARM64).
 
 Unlike heavy Docker-based dashboards (such as CasaOS or Umbrel) that exhaust 512 MB of RAM, StickStore runs as a single native Python script using **under 15 MB of RAM**, installs native `aarch64` packages and binaries directly via `systemd`, and automatically routes heavy app storage to `/mnt/hdd` to protect the OpenStick's internal 4 GB eMMC flash.
